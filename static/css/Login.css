@@ -1,0 +1,70 @@
+/* Fundo da tela no estilo Discord */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #2b2d31;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container principal */
+.login-container {
+  background-color: #313338;
+  padding: 2.5rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Título */
+.login-container h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #1e1f22;
+  color: white;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: 2px solid #5865F2;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #5865F2;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #4752C4;
+}

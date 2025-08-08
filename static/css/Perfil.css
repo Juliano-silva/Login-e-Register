@@ -1,0 +1,49 @@
+/* Fundo escuro estilo Discord */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #2b2d31;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+/* Centralização da Home */
+.home-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Cartão de perfil */
+.card {
+  background-color: #313338;
+  padding: 2.5rem;
+  border-radius: 16px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Imagem de perfil */
+.profile-image {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #5865F2;
+  margin-bottom: 1rem;
+}
+
+/* Nome */
+.card h2 {
+  margin: 0.5rem 0;
+  font-size: 1.6rem;
+}
+
+/* Texto */
+.card p {
+  margin: 0.25rem 0;
+  font-size: 1rem;
+  color: #ccc;
+}

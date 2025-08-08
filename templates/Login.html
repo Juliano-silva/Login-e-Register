@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <link rel="stylesheet" href="../static/css/Login.css" />
+</head>
+<body>
+  <div class="login-container">
+    <h2>Faça login</h2>
+    <label for="usuario">Nome ou Gmail</label>
+    <input type="text" id="usuario" name="usuario" required />
+
+    <label for="senha">Senha</label>
+    <input type="password" id="senha" name="senha" required />
+
+    <label for="senha_conf">Confirmar a Senha</label>
+    <input type="password" id="senha_conf" name="senha_conf" required />
+
+    <button onclick="Entrar()">Entrar</button>
+  </div>
+</body>
+<script src="../static/js/Login.js"></script>
+</html>

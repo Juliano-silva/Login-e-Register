@@ -1,0 +1,75 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #1e1f2b; /* Fundo escuro similar ao Discord */
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header fixo no topo */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #2b2d3c;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Botões */
+.nav-buttons button {
+    margin-left: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #5865F2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.nav-buttons button:hover {
+    background-color: #4752C4;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 3vh;
+    padding: 2vh;
+}
+
+/* Texto de boas-vindas centralizado */
+main {
+    flex: 1;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%)
+}
+
+.welcome-text {
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.welcome-texto{
+    margin-top: 2vh;
+    font-size: 20px;
+    text-align: justify;
+}
